@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraHealth - AI Diagnostic Assistant</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="logo">AuraHealth</div>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
+            <h1>Smarter Health Diagnostics with AI</h1>
+            <p>Empowering doctors and patients with lightning-fast, accurate health insights using our advanced AI engine.</p>
+            <a href="#features" class="cta-btn">Discover More</a>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <h2 data-aos="fade-up">Why Choose AuraHealth?</h2>
+        <div class="feature-cards">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3>Fast Analysis</h3>
+                <p>Get diagnostic results in seconds, reducing wait times and improving patient care seamlessly.</p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <h3>Secure & Private</h3>
+                <p>Your health data is encrypted end-to-end. We prioritize your privacy above all else.</p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="300">
+                <h3>24/7 AI Support</h3>
+                <p>Our intelligent virtual assistant is available round the clock to answer your health queries.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 data-aos="fade-up">Get In Touch</h2>
+        <div class="form-container" data-aos="fade-up" data-aos-delay="200">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                    <small class="error-text" id="nameError">Name is required</small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <small class="error-text" id="emailError">Valid email is required</small>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="How can we help you?"></textarea>
+                    <small class="error-text" id="messageError">Message cannot be empty</small>
+                </div>
+                <button type="submit" class="cta-btn">Send Message</button>
+                <p id="successMessage" class="success-text">Thank you! Your message has been sent.</p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AuraHealth. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
