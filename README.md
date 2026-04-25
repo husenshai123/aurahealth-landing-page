@@ -3,7 +3,7 @@
 A modern, fully responsive landing page for a fictional AI-powered health diagnostic product. This project was developed as part of a Web Development Internship assignment.
 
 ## 🚀 Live Demo
-[Yahan Apna Netlify/Vercel ka Live Link Paste Karna]
+(https://aurahealth-landing-page.vercel.app/)
 
 ## ✨ Features Implemented
 To ensure a premium user experience and demonstrate front-end capabilities, I have implemented the following features:
