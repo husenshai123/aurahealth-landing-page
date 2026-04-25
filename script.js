@@ -80,4 +80,4 @@ function setErrorFor(input) {
 function setSuccessFor(input) {
     const formGroup = input.parentElement;
     formGroup.classList.remove('error');
-}
+}``
